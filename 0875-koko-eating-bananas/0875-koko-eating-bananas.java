@@ -4,15 +4,16 @@ class Solution {
         int left = 1;
         int right = 0;
 
-        for(int i = 0; i<n; i++){
-            right = Math.max(right, piles[i]);
+        for(int pile : piles){
+            right = Math.max(right, pile);
         }
 
         while(left <= right){
-            int mid = left + (right - left) / 2;
+            int mid = left + (right-left) / 2;
+
             long hours = 0;
             for(int pile : piles){
-                hours = hours + (pile + mid - 1) / mid;
+                hours += (pile+mid-1) / mid;
             }
 
             if(hours <= h){
@@ -23,6 +24,5 @@ class Solution {
         }
 
         return left;
-
     }
 }
