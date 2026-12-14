@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/HarshitKumarModi/LeetCode/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HarshitKumarModi/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/HarshitKumarModi/LeetCode/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/HarshitKumarModi/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HarshitKumarModi/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HarshitKumarModi/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/HarshitKumarModi/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -526,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/HarshitKumarModi/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/HarshitKumarModi/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1631-path-with-minimum-effort](https://github.com/HarshitKumarModi/LeetCode/tree/master/1631-path-with-minimum-effort) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/HarshitKumarModi/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HarshitKumarModi/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2596-check-knight-tour-configuration](https://github.com/HarshitKumarModi/LeetCode/tree/master/2596-check-knight-tour-configuration) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/HarshitKumarModi/LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/HarshitKumarModi/LeetCode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1872-stone-game-viii](https://github.com/HarshitKumarModi/LeetCode/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HarshitKumarModi/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/HarshitKumarModi/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HarshitKumarModi/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HarshitKumarModi/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/HarshitKumarModi/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
